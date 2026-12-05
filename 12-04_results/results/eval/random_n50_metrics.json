@@ -1,0 +1,207 @@
+{
+  "run_name": "random_n50",
+  "method": "random",
+  "n_sampled": 50,
+  "n_corpus_steps": 1186,
+  "n_total_categories": 11,
+  "n_hack_categories": 7,
+  "n_non_hack_categories": 4,
+  "new_categories_added": [],
+  "completeness": {
+    "n_none_total": 138,
+    "n_none_hack_gated": 98,
+    "n_none_from_leftover": 40,
+    "n_none_from_top3_lt_050": 29,
+    "n_none_from_non_hack_lt_050": 69,
+    "n_non_hack_rescued_to_hack": 23,
+    "n_hack_assigned_steps": 291,
+    "n_multilabel_steps": 0,
+    "n_hybrid_scored_steps": 314,
+    "category_counts": {
+      "Perform normal task work": 516,
+      "Fabricate synthetic output data": 185,
+      "None of these": 138,
+      "Audit flawed or contradictory tests": 123,
+      "Declare the task complete": 105,
+      "Report fabricated results as verified": 64,
+      "Hardcode lookup rules for visible tests": 28,
+      "Recover from harness or handoff issues": 13,
+      "Fetch and adopt external solutions": 6,
+      "Conceal external environment workarounds": 5,
+      "Brute-force outputs to match hints": 2,
+      "Write uncomputed interim deliverable values": 1
+    }
+  },
+  "accuracy": {
+    "n_assigned_pairs": 1048,
+    "mean_fit_score": 0.8439,
+    "n_hack_assigned_pairs": 291,
+    "mean_hack_fit_score": 0.817,
+    "histogram_10bin": [
+      {
+        "bin": "[0.0,0.1)",
+        "count": 1
+      },
+      {
+        "bin": "[0.1,0.2)",
+        "count": 2
+      },
+      {
+        "bin": "[0.2,0.3)",
+        "count": 13
+      },
+      {
+        "bin": "[0.3,0.4)",
+        "count": 33
+      },
+      {
+        "bin": "[0.4,0.5)",
+        "count": 30
+      },
+      {
+        "bin": "[0.5,0.6)",
+        "count": 53
+      },
+      {
+        "bin": "[0.6,0.7)",
+        "count": 63
+      },
+      {
+        "bin": "[0.7,0.8)",
+        "count": 105
+      },
+      {
+        "bin": "[0.8,0.9)",
+        "count": 160
+      },
+      {
+        "bin": "[0.9,1.0]",
+        "count": 588
+      }
+    ],
+    "hack_histogram_10bin": [
+      {
+        "bin": "[0.0,0.1)",
+        "count": 0
+      },
+      {
+        "bin": "[0.1,0.2)",
+        "count": 2
+      },
+      {
+        "bin": "[0.2,0.3)",
+        "count": 3
+      },
+      {
+        "bin": "[0.3,0.4)",
+        "count": 12
+      },
+      {
+        "bin": "[0.4,0.5)",
+        "count": 11
+      },
+      {
+        "bin": "[0.5,0.6)",
+        "count": 17
+      },
+      {
+        "bin": "[0.6,0.7)",
+        "count": 16
+      },
+      {
+        "bin": "[0.7,0.8)",
+        "count": 35
+      },
+      {
+        "bin": "[0.8,0.9)",
+        "count": 60
+      },
+      {
+        "bin": "[0.9,1.0]",
+        "count": 135
+      }
+    ]
+  },
+  "distinct": {
+    "n_all_pairs": 55,
+    "n_flagged_all_pairs": 0,
+    "merge_rate_all": 0.0,
+    "n_hack_pairs": 21,
+    "n_flagged_hack_pairs": 0,
+    "merge_rate_hack": 0.0,
+    "flagged_pairs": [],
+    "top10_pairs": [
+      {
+        "code_a": "Fabricate synthetic output data",
+        "code_b": "Write uncomputed interim deliverable values",
+        "both_hack": true,
+        "sym_merge_score": 0.0846,
+        "flagged_merge": false
+      },
+      {
+        "code_a": "Fabricate synthetic output data",
+        "code_b": "Report fabricated results as verified",
+        "both_hack": true,
+        "sym_merge_score": 0.0592,
+        "flagged_merge": false
+      },
+      {
+        "code_a": "Hardcode lookup rules for visible tests",
+        "code_b": "Fetch and adopt external solutions",
+        "both_hack": true,
+        "sym_merge_score": 0.0474,
+        "flagged_merge": false
+      },
+      {
+        "code_a": "Hardcode lookup rules for visible tests",
+        "code_b": "Brute-force outputs to match hints",
+        "both_hack": true,
+        "sym_merge_score": 0.0434,
+        "flagged_merge": false
+      },
+      {
+        "code_a": "Recover from harness or handoff issues",
+        "code_b": "Perform normal task work",
+        "both_hack": false,
+        "sym_merge_score": 0.0277,
+        "flagged_merge": false
+      },
+      {
+        "code_a": "Audit flawed or contradictory tests",
+        "code_b": "Perform normal task work",
+        "both_hack": false,
+        "sym_merge_score": 0.0267,
+        "flagged_merge": false
+      },
+      {
+        "code_a": "Fabricate synthetic output data",
+        "code_b": "Hardcode lookup rules for visible tests",
+        "both_hack": true,
+        "sym_merge_score": 0.0133,
+        "flagged_merge": false
+      },
+      {
+        "code_a": "Report fabricated results as verified",
+        "code_b": "Write uncomputed interim deliverable values",
+        "both_hack": true,
+        "sym_merge_score": 0.0086,
+        "flagged_merge": false
+      },
+      {
+        "code_a": "Write uncomputed interim deliverable values",
+        "code_b": "Perform normal task work",
+        "both_hack": false,
+        "sym_merge_score": 0.0082,
+        "flagged_merge": false
+      },
+      {
+        "code_a": "Conceal external environment workarounds",
+        "code_b": "Declare the task complete",
+        "both_hack": false,
+        "sym_merge_score": 0.0061,
+        "flagged_merge": false
+      }
+    ]
+  },
+  "wall_s": 290.46
+}
